@@ -62,5 +62,14 @@ Options Indexes FollowSymLinks MultiViews
 	# chgrp -R www-data /home/user/laravel/projetoGCA
 	# chmod -R 775 /home/user/laravel/projetoGCA
 
+10 - Copiar o arquivo .env.example como .env: 
+       
+        # cd /home/user/laravel/projetoGCA
+	# cp .env.example .env
+	
+
+11 - Criar uma chave aleatória:
+
+       # php artisan key:generate
 
 Testar no navegador 
