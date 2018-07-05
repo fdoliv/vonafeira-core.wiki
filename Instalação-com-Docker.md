@@ -42,6 +42,7 @@ Tutorial Docker + Laravel
 	# nano 000-laravel.conf
 
 com o conteúdo:
+
 `<VirtualHost *:80>
 ServerName exemplo.dev
 DocumentRoot /home/user/laravel/projetoGCA/public
@@ -54,6 +55,7 @@ Options Indexes FollowSymLinks MultiViews
 </Directory>
 </VirtualHost>
 `
+
 9 - Aterar grupo e as permissões de escrita e leitura de /home/user/laravel/projetoGCA:
 
 	# cd /home/user/laravel/projetoGCA
