@@ -1,7 +1,7 @@
 Tutorial Docker + Laravel
 
 1 - Instalar o Docker
-	https://www.itzgeek.com/how-tos/linux/debian/how-to-install-docker-on-debian-9.html
+[link](	https://www.itzgeek.com/how-tos/linux/debian/how-to-install-docker-on-debian-9.html)
 2 - Comando básicos do docker: 
 
 	$ docker start nome_container - liga um container
