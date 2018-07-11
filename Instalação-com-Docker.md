@@ -23,7 +23,7 @@ Tutorial Docker + Laravel
 	# adduser user
 	# chown -R user /home/user 
 
-5 - Instale o git:
+5 - Instale o git (o container já terá o git instalado, pule para o passo 6):
 	
 	# apt update && apt install git -y
 
