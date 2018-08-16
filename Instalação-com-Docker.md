@@ -73,3 +73,9 @@ Options Indexes FollowSymLinks MultiViews
        # php artisan key:generate
 
 Testar no navegador 
+
+** Adicionando Dependências 
+
+Atualize os repositórios e instale:
+
+       # apt install php5-gd php5-intl php5-xsl
