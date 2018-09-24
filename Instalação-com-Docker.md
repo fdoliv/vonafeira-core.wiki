@@ -79,3 +79,7 @@ Testar no navegador
 Atualize os repositórios e instale:
 
        # apt install php5-gd php5-intl php5-xsl
+
+
+** Banco de dados
+       # docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -d postgres
