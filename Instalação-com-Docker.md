@@ -3,7 +3,7 @@ Tutorial Docker + Laravel
 1 - Instalar o Docker 
 [link](	https://www.itzgeek.com/how-tos/linux/debian/how-to-install-docker-on-debian-9.html)
 
-2 - Comando básicos do docker: 
+2 - Comando básicos do docker que serão necessários: 
 
 	$ docker start nome_container - liga um container
 	$ docker stop nome_container - desliga um container
@@ -18,17 +18,40 @@ Tutorial Docker + Laravel
 -v /home/nome_usuario/site:/home/user/laravel ->> mapeia a pasta /home/felipe/site na pasta /home/user/laravel dentro do container
 
 
-4 - Acesse o container e crie o usuario user e mude as propriedades da pasta /home/user:
+4 - Acesse o container e crie o usuário `user` e mude as propriedades da pasta `/home/user`:
 	
 	# adduser user
 	# chown -R user /home/user 
+5 - Abra o arquivo `/etc/apt/source.list`, substitua seu conteúdo e pelo conteúdo a seguir:
 
-5 - Instale o git (o container já terá o git instalado, pule para o passo 6):
+ `deb http://ftp.br.debian.org/debian/ jessie main non-free contrib`
+
+`deb-src http://ftp.br.debian.org/debian/ jessie main non-free contrib`
+
+
+`deb http://ftp.br.debian.org/debian/ jessie-updates main non-free contrib`
+
+`deb-src http://ftp.br.debian.org/debian/ jessie-updates main non-free contrib`
+
+
+`deb http://ftp.br.debian.org/debian/ jessie-backports main non-free contrib`
+
+`deb-src http://ftp.br.debian.org/debian/ jessie-backports main non-free contrib`
+
+
+`deb http://security.debian.org/ jessie/updates main contrib non-free`
+
+`deb-src http://security.debian.org/ jessie/updates main contrib non-free`
+
+`
+
+5.1 - Instale o git (o container já terá o git instalado, pule para o passo 6):
 	
 	# apt update && apt install git -y
 
-6 - clonar o repositório, com o usuario user:
-	
+
+6 - clonar o repositório, com o usuário `user`:
+	# su - user
 	$ cd /home/user/laravel
 	$ git clone https://github.com/flpdias14/projetoGCA.git
 
