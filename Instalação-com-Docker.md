@@ -51,6 +51,7 @@ Tutorial Docker + Laravel
 
 
 6 - clonar o repositório, com o usuário `user`:
+	
 	# su - user
 	$ cd /home/user/laravel
 	$ git clone https://github.com/flpdias14/projetoGCA.git
@@ -64,20 +65,9 @@ Tutorial Docker + Laravel
 	# cd /etc/apache2/sites-available/
 	# nano 000-laravel.conf
 
-com o conteúdo:
+com o conteúdo deste arquivo [000-laravel.conf](https://gist.github.com/flpdias14/51fa455441a943f32373b2cd3a02e69a#file-000-laravel-projetogca-conf)
 
-`<VirtualHost *:80>
-ServerName exemplo.dev
-DocumentRoot /home/user/laravel/projetoGCA/public
-<Directory "/home/user/laravel/projetoGCA/public">
-Options Indexes FollowSymLinks MultiViews
-        AllowOverride All
-        Order allow,deny
-        allow from all
-        Require all granted
-</Directory>
-</VirtualHost>
-`
+
 
 9 - Aterar grupo e as permissões de escrita e leitura de /home/user/laravel/projetoGCA:
 
