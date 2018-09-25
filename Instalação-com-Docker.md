@@ -22,28 +22,9 @@ Tutorial Docker + Laravel
 	
 	# adduser user
 	# chown -R user /home/user 
-5 - Abra o arquivo `/etc/apt/source.list`, substitua seu conteúdo e pelo conteúdo a seguir:
+5 - Abra o arquivo `/etc/apt/source.list`, substitua seu conteúdo e pelo conteúdo do arquivo [source.list](https://gist.github.com/flpdias14/11cfe675f61914cf0c92093ed46d693a#file-source-list-nonfree-debian-8):
 
- `deb http://ftp.br.debian.org/debian/ jessie main non-free contrib`
-
-`deb-src http://ftp.br.debian.org/debian/ jessie main non-free contrib`
-
-
-`deb http://ftp.br.debian.org/debian/ jessie-updates main non-free contrib`
-
-`deb-src http://ftp.br.debian.org/debian/ jessie-updates main non-free contrib`
-
-
-`deb http://ftp.br.debian.org/debian/ jessie-backports main non-free contrib`
-
-`deb-src http://ftp.br.debian.org/debian/ jessie-backports main non-free contrib`
-
-
-`deb http://security.debian.org/ jessie/updates main contrib non-free`
-
-`deb-src http://security.debian.org/ jessie/updates main contrib non-free`
-
-`
+ 
 
 5.1 - Instale o git (o container já terá o git instalado, pule para o passo 6):
 	
