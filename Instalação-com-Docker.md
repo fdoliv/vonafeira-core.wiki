@@ -30,6 +30,9 @@ Tutorial Docker + Laravel
 	
 	# apt update && apt install git -y
 
+5.2 - Instale os seguntes módulos:
+
+       # apt install php5-gd php5-intl php5-xsl
 
 6 - clonar o repositório, com o usuário `user`:
 	
@@ -68,11 +71,7 @@ com o conteúdo deste arquivo [000-laravel.conf](https://gist.github.com/flpdias
 
 Testar no navegador 
 
-** Adicionando Dependências 
 
-Atualize os repositórios e instale:
-
-       # apt install php5-gd php5-intl php5-xsl
 
 
 ** Banco de dados
