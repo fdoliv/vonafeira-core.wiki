@@ -25,14 +25,9 @@ Tutorial Docker + Laravel
 5 - Abra o arquivo `/etc/apt/source.list`, substitua seu conteúdo e pelo conteúdo do arquivo [source.list](https://gist.github.com/flpdias14/11cfe675f61914cf0c92093ed46d693a#file-source-list-nonfree-debian-8):
 
  
+5.1 - Instale os seguntes módulos:
 
-5.1 - Instale o git (o container já terá o git instalado, pule para o passo 6):
-	
-	# apt update && apt install git -y
-
-5.2 - Instale os seguntes módulos:
-
-       # apt install php5-gd php5-intl php5-xsl -y
+       # apt update && apt install php5-gd php5-intl php5-xsl -y
 
 6 - clonar o repositório, com o usuário `user`:
 	
