@@ -32,7 +32,7 @@ Tutorial Docker + Laravel
 
 5.2 - Instale os seguntes módulos:
 
-       # apt install php5-gd php5-intl php5-xsl
+       # apt install php5-gd php5-intl php5-xsl -y
 
 6 - clonar o repositório, com o usuário `user`:
 	
@@ -74,5 +74,5 @@ Testar no navegador
 
 
 
-** Banco de dados
+## Banco de dados
        # docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -d postgres
