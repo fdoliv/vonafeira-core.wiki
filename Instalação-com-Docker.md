@@ -39,7 +39,7 @@ Tutorial Docker + Laravel
 	
 	$ cd projetoGCA/
 	$ composer install 
-8 - Editar o arquivo sites do apache, com o usuario root:
+8 - Editar o arquivo sites do apache, com o usuario `root`:
 
 	# cd /etc/apache2/sites-available/
 	# nano 000-laravel.conf
@@ -48,13 +48,13 @@ com o conteúdo deste arquivo [000-laravel.conf](https://gist.github.com/flpdias
 
 
 
-9 - Aterar grupo e as permissões de escrita e leitura de /home/user/laravel/projetoGCA:
+9 - Aterar grupo e as permissões de escrita e leitura de `/home/user/laravel/projetoGCA`:
 
 	# cd /home/user/laravel/projetoGCA
 	# chgrp -R www-data /home/user/laravel/projetoGCA
 	# chmod -R 775 /home/user/laravel/projetoGCA
 
-10 - Copiar o arquivo .env.example como .env: 
+10 - Copiar o arquivo `.env.example` como `.env`: 
        
         # cd /home/user/laravel/projetoGCA
 	# cp .env.example .env
