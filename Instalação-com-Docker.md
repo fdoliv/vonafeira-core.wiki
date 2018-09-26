@@ -56,8 +56,9 @@ com o conteúdo deste arquivo [000-laravel.conf](https://gist.github.com/flpdias
 
 10 - Copiar o arquivo `.env.example` como `.env`: 
        
-        # cd /home/user/laravel/projetoGCA
-	# cp .env.example .env
+        # su - user
+        $ cd /home/user/laravel/projetoGCA
+	$ cp .env.example .env
 	
 
 11 - Criar uma chave aleatória:
