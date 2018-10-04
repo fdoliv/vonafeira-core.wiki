@@ -27,6 +27,15 @@ Passo 5:
         $ cp .env.example .env
         $ php artisan key:generate
 
+## Banco de dados
+
+Mysql versão 5.6:
+
+        $ docker run --name some-mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=<senha> -d mysql:5.6
+
+Postgres (ultima versão):
+
+        $ docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -d postgres
 
 (Após fazer as configurações de conexão com banco de dados no .env, Testar no navegador)
 
