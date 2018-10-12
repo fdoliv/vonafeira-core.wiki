@@ -39,3 +39,4 @@ Postgres (ultima versão):
 
 (Após fazer as configurações de conexão com banco de dados no .env, Testar no navegador)
 
+
